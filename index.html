@@ -1,1 +1,402 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diego Durán - Portafolio periodístico y editorial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+   body {
+        background-color: #020418;
+        font-family: "Helvetica Neue", sans-serif;
+        color:  #9fd8ff;
+ }
+  section {
+    min-height: 40vh;
+    padding: 40px;
+    margin-bottom: 190px;
+    background-color: #020418;
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #e0e0e0;
+      text-align: center;
+      max-width: 800px;
+      margin-left: auto;
+margin-right: auto;
+  }
+    h1 { font-size: 30px; }
+    .nota-autor {
+    font-size: 0.9rem;
+    color: #b8c7d9;
+    margin-top: 8px;
+}
+    a {
+    color: #1a1a1a;
+        display: inline-block;
+        padding: 15px 30px;
+        background-color: #f0f0f0;
+        text-decoration: none;
+        border-radius: 6px;
+}
+    a:hover {
+    background-color: #e6f3ff;
+        box-shadow: 0 0 15px #e6f3ff;
+}
+     nav a {
+font-weight: bold;
+}
+    .titulo-link {
+    color: #9fd8ff;
+    background-color: transparent;
+    padding: 0;
+    display: inline;
+    text-decoration: underline;
+}
+    .titulo-link:hover {
+    color: #ffffff;
+    background-color: transparent;
+    box-shadow: none;
+}
+    .tarjeta {
+    text-align: center;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+}
+    .fila-tarjetas { display: flex; justify-content: center; gap: 20px;}
+    .iconos {
+    display: flex;
+    justify-content:center;
+    gap: 20px;
+    font-size: 2rem;
+        margin-top: 20px;
+         animation: emergerIconos 0.6s ease-out;
+        }
+    @keyframes emergerIconos {
+    from {
+        transform: translateY(30px);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+    .fila-proyectos {
+    display: flex;
+        flex-direction: column;
+    gap: 20px;
+}
+.foto-perfil {
+    display: flex;
+       justify-content: center;
+    margin-bottom: 30px;
+    }
+.tarjeta-proyecto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    flex: 1;
+}
+.tarjeta-proyecto p,
+.tarjeta-proyecto ul {
+    text-align: left;
+}
+.tarjeta-proyecto ul {
+    padding-left: 20px;
+    line-height: 1.5;
+}
+    .tarjeta-proyecto:hover {
+box-shadow: 0 0 15px #ffffff;
+border: 3px solid white;
+        }
+    .tarjeta-proyecto img,
+    .tarjeta-proyecto video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto 10px auto;
+    border-radius: 8px;
+}
+.pie-evidencia {
+    font-size: 0.9rem;
+    color: #b8c7d9;
+    margin-bottom: 15px;
+}
+    .iconos-tecnologias {
+    font-size: 2.4em;
+    margin: 15px 0;
+}
+    .tarjeta i {
+    font-size: 2.7em;
+}
+    .boton-repo {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+  .fila-tarjetas {
+    flex-direction: column;
+  }
+  .iconos {
+     justify-content: center;
+     margin-top: 20px;
+  }
+  nav a {
+    padding: 6px;
+}
+  p {
+    font-size: 1.1rem;
+  }
+  .iframe-grafica{
+     height: 350px;
+  }  
+}
+</style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+    <body>
+    <section>
+        <nav>
+  <a href="#semblanza">Sobre mí</a>
+  <a href="#evidencias">Evidencias</a>
+  <a href="#reportajes-medios">Reportajes</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+        <h1>Diego Durán</h1>
+        <p>Periodista y editor digital</p>
+        <p>Narrativa, investigación, SEO / AEO / GEO y análisis de audiencias.</p>
+        <p class="nota-autor">Sitio diseñado y programado en HTML y CSS por Diego Durán.</p>
+        <img src="https://cdn.simpleicons.org/googlesearchconsole" alt="Google Search Console" width="40">
+<img src="https://cdn.simpleicons.org/googleanalytics" alt="Google Analytics" width="40">
+<img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" width="40">
+<img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="40">
+<img src="https://cdn.simpleicons.org/git" alt="Git" width="40">
+    </section>
 
+    <section id="semblanza">
+<h1>Sobre mí</h1> 
+<p>¡Hola! Soy Diego Durán. Durante años escribí historias y edité contenidos para conectar con audiencias masivas, combinando rigor periodístico, investigación documental y estrategias digitales para posicionar temas clave en buscadores, plataformas sociales y motores de respuesta.</p> 
+<p>Mi trayectoria incluye colaboración y edición en medios como Excélsior / Salud180 (Grupo Imagen), Upsocl, Infobae México y América, y la revista Tierra Adentro del Fondo de Cultura Económica, integrando criterio editorial, lectura de métricas de audiencia y herramientas de análisis de datos.</p>
+<div class="foto-perfil">
+ <img src="foto_perfil.jpeg" alt="Foto de perfil de Diego Durán" width="200">
+</div>
+<div class="iconos">
+<img src="https://cdn.simpleicons.org/googlesearchconsole" alt="Google Search Console" width="40">
+<img src="https://cdn.simpleicons.org/googleanalytics" alt="Google Analytics" width="40">
+<img src="https://cdn.simpleicons.org/python" alt="Python" width="40">
+<img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" width="40">
+</div>
+</section>
+
+<section id="evidencias">
+<h1>Evidencias de trabajo periodístico</h1>
+    <div class="fila-proyectos">
+
+        <!-- 1. Excélsior / Salud180 -->
+        <div class="tarjeta-proyecto">
+            <h2>1. Excélsior / Salud180 (Grupo Imagen)</h2>
+            <p><strong>Rol:</strong> Editor Web</p>
+            <p><strong>Objetivo general:</strong> Ejecuté estrategias de SEO editorial y AEO (Answer Engine Optimization) enfocadas en el posicionamiento en Google Search, Google Discover y respuestas generativas. Redacté y edité notas especializadas basadas en estudios científicos y fuentes médicas, coordinando la producción de formatos multimedia (video e imagen) para maximizar la captación de audiencia.</p>
+
+            <ul>
+                <li>
+                    <strong>Ángulo propio en coyuntura y tracción en Google Discover:</strong><br>
+                    Nota publicada: <a href="https://www.excelsior.com.mx/expresiones/que-enfermedad-tenia-julieta-fierro-desde-nina/1740580" target="_blank" rel="noopener noreferrer" class="titulo-link">Esta fue la enfermedad con la que Julieta Fierro lidió desde su infancia</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Ante la coyuntura del fallecimiento de la astrónoma mexicana, detecté y desarrollé un segundo ángulo de divulgación médica (dislexia) diseñado específicamente para captura en Google Discover. La nota generó un pico alto de tráfico orgánico, logrando que otros medios nacionales retomaran este mismo enfoque.
+                </li>
+            </ul>
+            <img src="foto_julieta_fierro.jpg" alt="Foto de la nota sobre Julieta Fierro">
+            <a href="https://www.excelsior.com.mx/expresiones/que-enfermedad-tenia-julieta-fierro-desde-nina/1740580" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer nota en Excélsior</a>
+
+            <ul>
+                <li>
+                    <strong>Cobertura epidemiológica continua y citación en motores de IA (GEO / AEO):</strong><br>
+                    Nota destacada: <a href="https://www.excelsior.com.mx/salud/el-sarampion-se-dispara-en-america-latina-el-brote-de-2025-es-31-veces-mayor-que-el-de-2024" target="_blank" rel="noopener noreferrer" class="titulo-link">Sarampión: los casos de 2025 superan 31 veces a los de 2024 en América Latina, según la OPS</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Realicé el monitoreo continuo de los boletines epidemiológicos de la Secretaría de Salud para reportar el avance del brote en México mediante un conjunto de notas de servicio (prevención, síntomas, vacunación y secuelas). A través de estrategias GEO y AEO, consolidé la autoridad temática de Excélsior y logré que los motores de respuesta con IA (AI Overviews y LLMs) citaran directamente mi contenido para responder consultas sobre el sarampión.
+                </li>
+            </ul>
+            <img src="foto_sarampion.jpg" alt="Foto de la nota sobre sarampión">
+            <video controls preload="metadata">
+                <source src="Grabacion geo-aeo.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+            <p class="pie-evidencia">Evidencia en video de citación y presencia en respuestas generativas (GEO) y resultados directos (AEO) sobre sarampión.</p>
+            <a href="https://www.excelsior.com.mx/salud/el-sarampion-se-dispara-en-america-latina-el-brote-de-2025-es-31-veces-mayor-que-el-de-2024" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer nota en Excélsior</a>
+
+            <ul>
+                <li>
+                    <strong>Contenido Evergreen y autoridad médica (E-E-A-T):</strong><br>
+                    Nota publicada: <a href="https://www.excelsior.com.mx/salud/que-es-el-dano-metabolico-y-como-saber-si-lo-tengo/1730878" target="_blank" rel="noopener noreferrer" class="titulo-link">¿Qué es el daño metabólico y cómo saber si lo tengo?</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Robustecí la autoridad del vertical de salud mediante entrevistas directas con especialistas clínicos y la cobertura de estudios especializados sobre enfermedades de alta incidencia en México (trastornos metabólicos, obesidad y oncología), posicionando contenidos evergreen de alta retención y tráfico sostenido.
+                </li>
+            </ul>
+            <img src="foto_dano_metabolico.jpg" alt="Foto de la nota sobre daño metabólico">
+            <a href="https://www.excelsior.com.mx/salud/que-es-el-dano-metabolico-y-como-saber-si-lo-tengo/1730878" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer nota en Excélsior</a>
+
+            <div class="iconos-tecnologias">
+                <i class="fa-solid fa-newspaper"></i>
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+        </div>
+
+        <!-- 2. Upsocl -->
+        <div class="tarjeta-proyecto">
+            <h2>2. Upsocl (Upsomedia)</h2>
+            <p><strong>Rol:</strong> Guionista</p>
+            <ul>
+                <li>
+                    <strong>Muestras audiovisuales:</strong><br>
+                    <a href="https://www.facebook.com/reel/1103839995407705" target="_blank" rel="noopener noreferrer" class="titulo-link">Reel 1: Cobertura de coyuntura en la vertical Pop</a><br>
+                    <a href="https://www.facebook.com/reel/2293086598149473" target="_blank" rel="noopener noreferrer" class="titulo-link">Reel 2: Narrativa viral y retención de audiencia</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Elaboré guiones de formato corto basados en coyunturas de entretenimiento y monitoreo en tiempo real de los temas más buscados. Mediante estrategias de Social SEO y optimización narrativa para retención (watch time) en plataformas de Meta, mantuvimos al equipo en los primeros lugares de visualizaciones de la vertical, alcanzando entre 70 y 180 millones de reproducciones mensuales.
+                </li>
+            </ul>
+            <img src="foto_upsocl_1.jpg" alt="Captura del Reel 1 de Upsocl">
+            <a href="https://www.facebook.com/reel/1103839995407705" target="_blank" rel="noopener noreferrer" class="boton-repo">Ver Reel 1</a>
+
+            <img src="foto_upsocl_2.jpg" alt="Captura del Reel 2 de Upsocl">
+            <a href="https://www.facebook.com/reel/2293086598149473" target="_blank" rel="noopener noreferrer" class="boton-repo">Ver Reel 2</a>
+
+            <div class="iconos-tecnologias">
+                <i class="fa-solid fa-film"></i>
+                <i class="fa-solid fa-fire"></i>
+            </div>
+        </div>
+
+        <!-- 3. Infobae México y América -->
+        <div class="tarjeta-proyecto">
+            <h2>3. Infobae México y América</h2>
+            <p><strong>Rol:</strong> Redactor y Editor Evergreen</p>
+            <p><strong>Objetivo general:</strong> Investigué y redacté temas estratégicos de alto potencial de búsqueda (Search) para impulsar el tráfico orgánico y las visitas en Infobae México y América, combinando análisis SEO con entrevistas a expertos, revisión de estudios internacionales y consulta de documentos oficiales (contribución editorial dentro del equipo regional con el que el medio alcanzó el primer lugar de audiencia en 2024).</p>
+
+            <ul>
+                <li>
+                    <strong>Salud sexual, entrevistas clínicas y SEO de cola larga:</strong><br>
+                    <a href="https://www.infobae.com/salud/2023/11/13/deseo-sexual-en-hombres-y-mujeres-por-que-puede-disminuir-a-cualquier-edad-y-las-posibles-soluciones/" target="_blank" rel="noopener noreferrer" class="titulo-link">Deseo sexual en hombres y mujeres: por qué puede disminuir a cualquier edad y las posibles soluciones</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Construí una pieza evergreen respaldada por entrevistas con especialistas clínicos de México y Argentina y literatura médica (JAMA, Elsevier), capturando tráfico orgánico recurrente en búsquedas de salud y bienestar.
+                </li>
+            </ul>
+            <img src="foto_infobae_salud.jpg" alt="Foto de la nota sobre deseo sexual en Infobae">
+            <a href="https://www.infobae.com/salud/2023/11/13/deseo-sexual-en-hombres-y-mujeres-por-que-puede-disminuir-a-cualquier-edad-y-las-posibles-soluciones/" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer en Infobae</a>
+
+            <ul>
+                <li>
+                    <strong>Periodismo social y fenómenos digitales:</strong><br>
+                    <a href="https://www.infobae.com/mexico/2023/03/03/que-son-los-celibes-involuntarios-y-por-que-se-mueven-en-mexico-entre-el-machismo-y-la-autocompasión/" target="_blank" rel="noopener noreferrer" class="titulo-link">Qué son los célibes involuntarios y por qué se mueven en México entre el machismo y la autocompasión</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Desarrollé un reportaje explicativo con testimonios directos y estudios de género sobre subculturas digitales, capitalizando búsquedas emergentes sobre violencia digital en México.
+                </li>
+            </ul>
+            <img src="foto_infobae_celibes.jpg" alt="Foto del reportaje sobre célibes involuntarios">
+            <a href="https://www.infobae.com/mexico/2023/03/03/que-son-los-celibes-involuntarios-y-por-que-se-mueven-en-mexico-entre-el-machismo-y-la-autocompasión/" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer en Infobae</a>
+
+            <ul>
+                <li>
+                    <strong>Investigación de archivo histórico y exclusiva documental:</strong><br>
+                    <a href="https://www.infobae.com/mexico/2023/02/01/chuck-berry-y-su-oscura-noche-en-mexico-que-lo-llevo-a-prision-por-tener-sexo-con-una-menor/" target="_blank" rel="noopener noreferrer" class="titulo-link">Chuck Berry y su oscura noche en México que lo llevó a prisión por tener sexo con una menor</a>
+                </li>
+                <li>
+                    <strong>Estrategia y logro:</strong> Redacté una crónica de investigación basada en transcripciones judiciales desclasificadas de los Archivos Nacionales de EE. UU., aportando exclusividad documental y altos tiempos de retención de lectura.
+                </li>
+            </ul>
+            <img src="foto_infobae_chuck.jpg" alt="Foto de la crónica sobre Chuck Berry">
+            <a href="https://www.infobae.com/mexico/2023/02/01/chuck-berry-y-su-oscura-noche-en-mexico-que-lo-llevo-a-prision-por-tener-sexo-con-una-menor/" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer en Infobae</a>
+
+            <div class="iconos-tecnologias">
+                <i class="fa-solid fa-file-lines"></i>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+        </div>
+
+        <!-- 4. Revista Tierra Adentro — FCE -->
+        <div class="tarjeta-proyecto">
+            <h2>4. Revista Tierra Adentro — Fondo de Cultura Económica (FCE)</h2>
+            <p><strong>Colaborador Editorial Activo (2019 – presente)</strong></p>
+            <p><strong>Perfil editorial:</strong> Diego Durán</p>
+            <p>Desde 2019 he publicado ensayos literarios, crónicas y reportajes culturales en la revista del Fondo de Cultura Económica.</p>
+            <img src="foto_tierra_adentro.jpg" alt="Revista Tierra Adentro FCE">
+
+            <ul>
+                <li>
+                    <strong>Crónica destacada:</strong> <a href="https://tierraadentro.fondodeculturaeconomica.com/covid-19-narrativa-mexicana-joven-sobre-desde-y-contra-la-pandemia/" target="_blank" rel="noopener noreferrer" class="titulo-link">La fiebre de las fronteras</a>
+                </li>
+                <li>
+                    <strong>Reseña y publicación:</strong> Crónica que reconstruye, a partir del testimonio en primera persona de una enfermera que atendió los primeros casos de COVID-19 en México, el inicio de la emergencia sanitaria en el país. El texto cruza el relato clínico con entrevistas a especialistas y datos epidemiológicos para documentar el primer escenario de la pandemia, y fue seleccionado para integrar la antología <em>COVID-19: narrativa mexicana joven sobre, desde y contra la pandemia</em>, editada por el Fondo de Cultura Económica.
+                </li>
+            </ul>
+            <img src="foto_fiebre_fronteras.jpg" alt="Antología COVID-19 narrativa mexicana joven del Fondo de Cultura Económica">
+            <a href="https://tierraadentro.fondodeculturaeconomica.com/covid-19-narrativa-mexicana-joven-sobre-desde-y-contra-la-pandemia/" target="_blank" rel="noopener noreferrer" class="boton-repo">Ver publicación en Tierra Adentro</a>
+
+            <div class="iconos-tecnologias">
+                <i class="fa-solid fa-book-open"></i>
+                <i class="fa-solid fa-feather-pointed"></i>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Sección nueva: Reportajes publicados en otros medios -->
+<section id="reportajes-medios">
+<h1>Reportajes publicados en otros medios</h1>
+    <div class="fila-proyectos">
+
+        <div class="tarjeta-proyecto">
+            <h2><a href="https://www.excelsior.com.mx/salud/los-videojuegos-generan-violencia/1743329" target="_blank" rel="noopener noreferrer" class="titulo-link">Videojuegos y violencia: ¿Son la causa de la agresión o un factor de riesgo?</a></h2>
+            <img src="portada_videojuegos.jpg" alt="Portada del reportaje sobre videojuegos y violencia">
+            <p>Análisis publicado en Excélsior sobre si los videojuegos violentos generan agresividad o funcionan como factor de riesgo según el entorno familiar, la regulación emocional y la toxicidad en línea. Contrasta estudios científicos, especialistas en psicología y sociología, testimonios de jugadores y el debate sobre regulación y supervisión.</p>
+            <a href="https://www.excelsior.com.mx/salud/los-videojuegos-generan-violencia/1743329" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer reportaje</a>
+        </div>
+
+        <div class="tarjeta-proyecto">
+            <h2><a href="https://mujeres.expansion.mx/especiales/2021/05/03/ciberacoso-a-mujeres-la-otra-crisis-en-la-pandemia" target="_blank" rel="noopener noreferrer" class="titulo-link">Ciberacoso a mujeres: la otra crisis en la pandemia</a></h2>
+            <img src="portada_ciberacoso.jpg" alt="Portada del reportaje sobre ciberacoso a mujeres">
+            <p>El reportaje publicado en Expansión documenta el repunte del ciberacoso y la violencia digital en México durante el confinamiento, con mayor impacto en mujeres jóvenes y en espacios laborales y cotidianos. Combina testimonios, estadísticas oficiales y colectivas feministas, además de explicar los avances de la Ley Olimpia y las recomendaciones de atención institucional.</p>
+            <a href="https://mujeres.expansion.mx/especiales/2021/05/03/ciberacoso-a-mujeres-la-otra-crisis-en-la-pandemia" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer reportaje</a>
+        </div>
+
+        <div class="tarjeta-proyecto">
+            <h2><a href="https://www.chilango.com/noticias/reportajes/como-ayudar-a-una-persona-con-depresion/" target="_blank" rel="noopener noreferrer" class="titulo-link">Tenemos que hablar de la depresión (sus alertas y estigmas)</a></h2>
+            <img src="portada_depresion.jpg" alt="Portada del reportaje sobre depresión">
+            <p>Reportaje publicado en Chilango sobre los obstáculos para acceder a tratamiento psiquiátrico y psicológico en México, donde la depresión representa una de las principales causas de discapacidad y persiste un marcado déficit de especialistas y presupuesto público. A través de historias de vida, análisis de especialistas en psicología y cifras institucionales, el texto identifica señales de alerta, el peso del estigma social y rutas de apoyo para acompañar a personas en crisis.</p>
+            <a href="https://www.chilango.com/noticias/reportajes/como-ayudar-a-una-persona-con-depresion/" target="_blank" rel="noopener noreferrer" class="boton-repo">Leer reportaje</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contacto">
+<h1>Contacto</h1>
+<p> ¿Te gusta mi trabajo? ¡Contáctame! </p>
+<div class="fila-tarjetas">
+<div class="tarjeta">
+    <a href="mailto:durandiego099@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Enviar correo</h3>
+    </a>
+</div>
+<div class="tarjeta">
+    <a href="https://www.linkedin.com/in/diego-duran-jr-data-scientist/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i>
+        <h3>LinkedIn </h3>
+    </a>
+</div>
+<div class="tarjeta">
+    <a 
+href="CV_Diego_Duran.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>
+<h3>Descarga mi cv</h3>
+    </a>
+</div>
+</div>
+</section>
+</body>
+</html>
